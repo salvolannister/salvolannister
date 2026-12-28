@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <h1 align="center">Hey there, I'm Salvatore! 🚀</h1>
 <p align="center"><b>C++ programmer · Game dev · Embedded tinkerer · Professional topic-hopper</b></p>
 
